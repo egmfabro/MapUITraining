@@ -34,8 +34,16 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				MapViewModelTests.swift,
 			);
 			target = 29B1A3512F904E7C005C628B /* MapUITraining */;
+		};
+		29B1A38D2F90567B005C628B /* Exceptions for "MapUITraining" folder in "MapUITrainingTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				MapViewModelTests.swift,
+			);
+			target = 29B1A3672F904E7E005C628B /* MapUITrainingTests */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -44,6 +52,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				29B1A37A2F904E7E005C628B /* Exceptions for "MapUITraining" folder in "MapUITraining" target */,
+				29B1A38D2F90567B005C628B /* Exceptions for "MapUITraining" folder in "MapUITrainingTests" target */,
 			);
 			path = MapUITraining;
 			sourceTree = "<group>";
